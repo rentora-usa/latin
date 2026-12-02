@@ -42,8 +42,7 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
 // VIDEO SETUP: replace the empty src below with your Google Drive /preview URL.
 // Example: https://drive.google.com/file/d/YOUR_FILE_ID/preview
-const driveEmbedUrl = '';
-if (driveEmbedUrl.trim()) {
+const driveEmbedUrl = 'https://drive.google.com/file/d/19sMa9SRce-3rYM37YNRIk2UgSiVm9_GV/preview';if (driveEmbedUrl.trim()) {
   const frame = document.getElementById('driveVideo');
   frame.src = driveEmbedUrl.trim();
   frame.style.display = 'block';
